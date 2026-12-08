@@ -8,7 +8,7 @@ Engineering intelligent production systems, scalable multi-tenant SaaS platforms
 
 ## 🚀 About Me
 
-I'm a **Senior Full Stack AI Engineer & SaaS Builder** with 4.5+ years of professional experience shipping production-ready applications. I specialize in complete product ownership, architecting distributed cloud backends, designing advanced multi-agent orchestrations, building modern web/mobile interfaces, and setting up robust CI/CD pipelines.
+I'm a **Senior Full Stack AI Engineer & SaaS Builder** with 6 years of professional experience shipping production-ready applications. I specialize in complete product ownership, architecting distributed cloud backends, designing advanced multi-agent orchestrations, building modern web/mobile interfaces, and setting up robust CI/CD pipelines.
 
 I bridge the gap between deep AI integration and heavy-duty product engineering to build software that drives real business impact.
 
